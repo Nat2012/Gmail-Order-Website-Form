@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GMAIL FORM</title>
+    <link rel="stylesheet" href="APForm.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form action="" id="contact-form">
+        <label for="uname" id="unamelabel">Username:</label><br />
+        <input type="text" id="uname" name="user_name" /><br />
+        <label for="lname" id="gmaillabel">GMAIL:</label><br />
+        <input type="text" id="gmail" name="gmail" /><br /><br />
+        <label for="address" id="addresslabel">Address:</label><br>
+        <input type="text" id="address" name="user_address"><br>
+        <input type="submit" value="Submit" id="submit" />
+
+      </form>
+    </div>
+  </body>
+  <script
+    type="text/javascript"
+    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"
+  ></script>
+  <script src="APForm.js"></script>
+</html

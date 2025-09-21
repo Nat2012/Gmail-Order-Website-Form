@@ -1,0 +1,109 @@
+body{
+    width: 95%;
+    height: 90%;
+    position: absolute;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    position: relative;
+    padding: 20px;
+    top: 50px;
+    width: 500px;
+    height: 80%;
+    background: #fff;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.489);
+    border-radius: 10px;
+    display: flex;
+}
+
+
+#unamelabel{
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #5a5555;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    position: relative;
+}
+
+#uname{
+    width: 450px;
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 1em;
+    margin-top: 10px;
+}
+
+
+#gmaillabel{
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #5a5555;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    position: relative;
+    top: 30px;
+}
+
+#gmail{
+    width: 450px;
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 1em;
+    margin-top: 10px;
+    position: relative;
+    top: 30px;
+}
+
+
+#addresslabel{
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #5a5555;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    position: relative;
+    top: 30px;
+}
+
+#address{
+    width: 450px;
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 1em;
+    margin-top: 10px;
+    position: relative;
+    top: 30px;
+}
+
+#submit{
+    width: 100px;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    background-color: #46ff03;
+    color: #5a5555;
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 20px;
+    cursor: pointer;
+    position: relative;
+    top: 50px;
+    left: 43%;
+    transition: 0.4s;
+}
+
+#submit:hover{
+    background-color: #1c7502;
+    color: white;
+    transform: scale(1.1);
+}
